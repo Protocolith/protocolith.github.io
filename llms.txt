@@ -11,6 +11,10 @@
 - [Repository](https://github.com/Protocolith/protocolith): source, issues, discussions
 - [PyPI](https://pypi.org/project/protocolith/): `pip install protocolith`
 
+## Papers
+- [Protocolith: Design and Tampering Evaluation of a Hash-Chained Ledger for Trial Records](https://doi.org/10.5281/zenodo.25124703): preprint, not peer reviewed
+- [All papers by the maintainer](https://neozork.github.io/publications.html)
+
 ## Rules for agents
 - Freeze the protocol before any run; record every run, including failures and blocked sources.
 - Call claim-check before stating a result and use its wording (protocolith_claim_check).
