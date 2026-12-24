@@ -4,7 +4,7 @@
 
 ## Docs
 - [Documentation](https://protocolith.github.io/protocolith/docs/): guides, reference, specification
-- [AI agent guide (MCP)](https://protocolith.github.io/protocolith/docs/guides/ai-agent-mcp/): tools, resources, prompts
+- [AI agent guide (MCP)](https://protocolith.github.io/protocolith/docs/guides-ai-agent-mcp/): tools, resources, prompts
 - [Core specification](https://github.com/Protocolith/protocolith/blob/main/docs/spec/CORE_SPEC.md): ledger format, rules, error codes
 
 ## Code
@@ -13,6 +13,9 @@
 
 ## Papers
 - [Protocolith: Design and Tampering Evaluation of a Hash-Chained Ledger for Trial Records](https://doi.org/10.5281/zenodo.25124703): preprint, not peer reviewed
+- [Measure First, Claim Second: A Distribution-Based Instrument for Time Series and Its Limits](https://doi.org/10.5281/zenodo.25560500): Quantum Wave Core preprint, not peer reviewed
+- [One Alarm Threshold, Many Sensors: Scale-Free Shape Comparison with Label-Free Abstention](https://doi.org/10.5281/zenodo.25560516): Quantum Wave Core preprint, not peer reviewed
+- [What Did Not Survive: Failed Tests, Corrections and Lost Data in a One-Person Research Project on Time Series](https://doi.org/10.5281/zenodo.25560523): Quantum Wave Core preprint, not peer reviewed
 - [All papers by the maintainer](https://neozork.github.io/publications.html)
 
 ## Rules for agents
